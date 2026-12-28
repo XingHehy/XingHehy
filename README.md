@@ -44,7 +44,7 @@
 
   <!-- 第二行：Stats + Streak 卡 -->
   <div style="display:flex;flex-wrap:nowrap;justify-content:center;gap:1rem;margin-bottom:1rem;width:100%;max-width:1100px;margin-left:auto;margin-right:auto;">
-    <img src="https://github.com/XingHehy/XingHehy/raw/main/profile/stats.svg"
+    <img src="https://github-stats-extended.vercel.app/api?username=XingHehy&show_icons=true&include_all_commits=true&theme=city_lights"
          alt="GitHub Stats"
          style="max-width:420px;border-radius:10px;box-shadow:0 0 20px rgba(0,240,255,0.15);">
     <img src="https://github-readme-streak-stats.herokuapp.com/?user=XingHehy&theme=tokyonight&hide_border=true&background=0A0F1C&stroke=00F0FF&ring=00F0FF&fire=00F0FF&currStreakLabel=00F0FF&sideLabels=CDEFFF"
